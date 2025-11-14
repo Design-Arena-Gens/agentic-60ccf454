@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-neutral-200;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply font-sans;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glow-sm {
+    box-shadow: 0 0 15px rgba(100, 116, 139, 0.1);
+  }
+
+  .glow-md {
+    box-shadow: 0 0 30px rgba(100, 116, 139, 0.15);
+  }
+}
+
+/* Neural network background effect */
+.neural-bg {
+  background:
+    radial-gradient(circle at 20% 50%, rgba(148, 163, 184, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(148, 163, 184, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 40% 20%, rgba(148, 163, 184, 0.02) 0%, transparent 50%);
+}
+
+/* Smooth cursor transition */
+* {
+  cursor: none;
+}
+
+a, button, [role="button"] {
+  cursor: none;
+}
